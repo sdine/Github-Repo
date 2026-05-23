@@ -1,1 +1,2 @@
-Thi sis a sample text
+This is a sample text
+New feature has been added. 
