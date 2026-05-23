@@ -1,2 +1,4 @@
 This is a sample text
 New feature has been added. 
+
+I have added new features using the cloned functionality. 
